@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+
+// PNG-encoded image
+message WindowRequest {
+  bytes image = 1;   
+}
+
+message Detection {
+  float x1 = 1;
+  float y1 = 2;
+  float x2 = 3;
+  float y2 = 4;
+  float score = 5;
+  int32 label = 6;
+}
+
+message WindowResponse {
+  repeated Detection detections = 1;
+}
+
+service YoloService {
+  rpc Detect(WindowRequest) returns (WindowResponse);
+}
