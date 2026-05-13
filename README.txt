@@ -1,5 +1,6 @@
 To run the following programs first follow these steps
 **Make sure to have python 3 installed on a 64-bit linux system**
+**Make sure to have git and git-lfs packages installed as well**
 
 1. Run make install to install a python virtual enviroment and packages
 
