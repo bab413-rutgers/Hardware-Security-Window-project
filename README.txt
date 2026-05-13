@@ -1,3 +1,8 @@
+--Disclaimer--
+The source code in this repo was made with the help of AI, ChatGPT with no subscription was used
+
+
+--Installation and Use--
 To run the following programs first follow these steps
 **Make sure to have python 3 installed on a 64-bit linux system**
 **Make sure to have git and git-lfs packages installed as well**
@@ -51,5 +56,18 @@ To run the following programs first follow these steps
         port 3 = 50053
         port 4 = 50054
         port 5 = 50055
+
+
+
+--References--
+This project uses both the COCO dataset and Ultralytics YOLO model. Project Windowing technique is also based on A Distributed Framework for Privacy-Enchanced Vison Transformers on the Edge and such will be referenced here
+
+Ding, Z., Zhu, M., Tang, Z., Wei, S., & Liu, Y. (2025). A Distributed Framework for Privacy-Enhanced Vision Transformers on the Edge. Proceedings of the Tenth ACM/IEEE Symposium on Edge Computing. Presented at the the Hilton Arlington National Landing, Arlington, VA, USA. doi:10.1145/3769102.3772714
+
+Lin, T.-Y., Maire, M., Belongie, S., Bourdev, L., Girshick, R., Hays, J., … Dollár, P. (2015). Microsoft COCO: Common Objects in Context. arXiv [Cs.CV]. Retrieved from http://arxiv.org/abs/1405.0312
+
+Jocher, G., & Qiu, J. (2026). Ultralytics YOLO26 (Version 26.0.0). Retrieved from https://github.com/ultralytics/ultralytics
+
+
 
         
