@@ -1,5 +1,6 @@
 
 install:
+	git lfs pull
 	unzip COCO/annotations_trainval2017.zip -d ./COCO/
 	unzip COCO/val2017.zip -d ./COCO/
 	python3 -m venv .venv
